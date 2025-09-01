@@ -67,7 +67,7 @@ Bankist comes with **two demo users** so you can explore the app functionality i
 
 ## Live Demo & Links
 
-- **Live Demo:** [Bankist App on Vercel](https://project.vercel.app)
+- **Live Demo:** [Bankist App on Vercel](https://minimalist-bank-app.vercel.app)
 - **GitHub Repository:** [Bankist App Code](https://github.com/kikson9/minimalist-bank-app)
 
 ---
